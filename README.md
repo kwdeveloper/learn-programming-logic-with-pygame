@@ -19,3 +19,4 @@ Please note that the games weren’t coded for efficiency, nor in a _Pythonic_ w
     Game 4 - Tetromino
     Annotations
 
+You can access the book—available in EPUB and PDF versions—at this [link](https://github.com/kwdeveloper/learn-programming-logic-with-pygame/tree/main/book).
